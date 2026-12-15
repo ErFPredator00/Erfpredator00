@@ -1,5 +1,3 @@
-![Backend Developer](./backend-developer-banner.svg)
-
 <h3 align="center">Backend Developer | Python Developer</h3>
 
 <p align="center">
